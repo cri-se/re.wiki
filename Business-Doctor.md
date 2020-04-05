@@ -1,1 +1,1 @@
- Immediate professional organized help for small and medium sized businesses to get through the crisis and grow
+ Immediate professional coordinated help for small and medium sized businesses to get through the crisis and grow
